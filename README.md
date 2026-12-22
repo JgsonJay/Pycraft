@@ -19,12 +19,11 @@ rotate and shear with matrices, a graph on a map, and your own picture on maps.
 
 ## Try it
 
-There is no ready-made download yet, so you build the mod file yourself first (see below). You need Minecraft Java
-Edition 1.21.1.
+You need Minecraft Java Edition 1.21.1.
 
 1. Install [Fabric Loader](https://fabricmc.net/use/installer/) 0.19.3 or newer for Minecraft 1.21.1.
-2. Put [Fabric API](https://modrinth.com/mod/fabric-api) 0.116.17+1.21.1 and the PyCraft jar in your
-   `.minecraft/mods` folder.
+2. Put [Fabric API](https://modrinth.com/mod/fabric-api) 0.116.17+1.21.1 and
+   [`pycraft-1.0.0.jar`](https://github.com/JgsonJay/Pycraft/releases/latest) in your `.minecraft/mods` folder.
 3. Install [Python 3.9 or newer](https://www.python.org/downloads/) and the packages the demo blocks use:
 
    ```bash
