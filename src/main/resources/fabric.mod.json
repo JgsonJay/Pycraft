@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pycraft",
+  "version": "${version}",
+  "name": "PyCraft",
+  "description": "Write Python scripts in-game that change the Minecraft world.",
+  "authors": ["JgsonJay"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.pycraft.PyCraft"],
+    "client": ["dev.pycraft.client.PyCraftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

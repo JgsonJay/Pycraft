@@ -1,0 +1,21 @@
+{
+  "parent": "pycraft:image_transform",
+  "display": {
+    "icon": {
+      "id": "minecraft:filled_map"
+    },
+    "title": {
+      "translate": "advancements.pycraft.low_ranks.title"
+    },
+    "description": {
+      "translate": "advancements.pycraft.low_ranks.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "criteria": {
+    "squashed_a_picture": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

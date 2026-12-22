@@ -1,0 +1,20 @@
+{
+  "parent": "pycraft:root",
+  "display": {
+    "icon": {
+      "id": "pycraft:pattern_rotate"
+    },
+    "title": {
+      "translate": "advancements.pycraft.shapeshifter.title"
+    },
+    "description": {
+      "translate": "advancements.pycraft.shapeshifter.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "changed_a_pattern": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "pycraft:gold_trail",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_block"
+    },
+    "title": {
+      "translate": "advancements.pycraft.own_path.title"
+    },
+    "description": {
+      "translate": "advancements.pycraft.own_path.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "criteria": {
+    "placed_another_block": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

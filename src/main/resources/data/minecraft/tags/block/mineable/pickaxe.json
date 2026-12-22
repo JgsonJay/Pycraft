@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "pycraft:code_block",
+    "pycraft:gold_trail",
+    "pycraft:countdown",
+    "pycraft:pattern",
+    "pycraft:pattern_flip",
+    "pycraft:pattern_rotate",
+    "pycraft:pattern_shear",
+    "pycraft:pattern_scale",
+    "pycraft:pattern_inverse",
+    "pycraft:plot_map",
+    "pycraft:matrix_quiz",
+    "pycraft:image_map"
+  ]
+}

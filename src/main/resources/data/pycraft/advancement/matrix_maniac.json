@@ -1,0 +1,30 @@
+{
+  "parent": "pycraft:shapeshifter",
+  "display": {
+    "icon": {
+      "id": "pycraft:pattern_scale"
+    },
+    "title": {
+      "translate": "advancements.pycraft.matrix_maniac.title"
+    },
+    "description": {
+      "translate": "advancements.pycraft.matrix_maniac.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "criteria": {
+    "pattern_flip": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_rotate": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_shear": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_scale": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

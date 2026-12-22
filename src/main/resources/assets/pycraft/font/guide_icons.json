@@ -1,0 +1,67 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "pycraft:block/code_block.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/writable_book.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/gold_block.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\ue002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "pycraft:block/pattern.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\ue003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "pycraft:block/matrix_quiz.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\ue004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "pycraft:block/image_map.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\ue005"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/sprites/advancements/challenge_frame_obtained.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\ue006"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "pycraft:root",
+  "display": {
+    "icon": {
+      "id": "pycraft:code_block"
+    },
+    "title": {
+      "translate": "advancements.pycraft.first_script.title"
+    },
+    "description": {
+      "translate": "advancements.pycraft.first_script.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "ran_without_errors": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

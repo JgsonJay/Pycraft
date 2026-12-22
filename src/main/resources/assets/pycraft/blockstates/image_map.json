@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "pycraft:block/image_map" }
+  }
+}

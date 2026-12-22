@@ -1,0 +1,55 @@
+# Builds PyCraft and runs every test on a clean computer after each push, so a problem hidden by
+# the author's own setup (a package installed only there, a file Git does not have) still shows up.
+name: Build and test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: actions/setup-python@v5
+        id: python
+        with:
+          python-version: "3.12"
+
+      - name: Install the Python packages scripts and tests use
+        run: python -m pip install numpy scipy matplotlib
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # The in-game tests start a real Minecraft server, which needs the Minecraft EULA
+      # (https://aka.ms/MinecraftEULA). The project's author accepts it for these runs, as on their own computer.
+      - name: Accept the Minecraft EULA for the in-game tests
+        run: echo "minecraft.eula=true" > local.properties
+
+      - name: Build and run all tests
+        run: ./gradlew build
+        env:
+          PYCRAFT_PYTHON: ${{ steps.python.outputs.python-path }}
+
+      - name: Keep the jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: pycraft-jar
+          path: build/libs/*.jar
+
+      - name: Keep the test reports if a test failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: |
+            build/reports/tests/
+            build/run/gametest/logs/

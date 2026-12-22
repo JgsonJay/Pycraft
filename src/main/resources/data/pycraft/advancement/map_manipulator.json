@@ -1,0 +1,21 @@
+{
+  "parent": "pycraft:image_transform",
+  "display": {
+    "icon": {
+      "id": "minecraft:item_frame"
+    },
+    "title": {
+      "translate": "advancements.pycraft.map_manipulator.title"
+    },
+    "description": {
+      "translate": "advancements.pycraft.map_manipulator.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "criteria": {
+    "moved_a_picture": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

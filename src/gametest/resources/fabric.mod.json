@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "pycraft-gametest",
+  "version": "1.0.0",
+  "name": "PyCraft game tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["dev.pycraft.gametest.PyCraftGameTests"],
+    "client": ["dev.pycraft.gametest.ScreenTest"]
+  },
+  "depends": {
+    "pycraft": "*"
+  }
+}

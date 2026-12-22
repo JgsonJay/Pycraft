@@ -1,0 +1,20 @@
+{
+  "parent": "pycraft:root",
+  "display": {
+    "icon": {
+      "id": "pycraft:matrix_quiz"
+    },
+    "title": {
+      "translate": "advancements.pycraft.construction.title"
+    },
+    "description": {
+      "translate": "advancements.pycraft.construction.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "every_answer_right": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

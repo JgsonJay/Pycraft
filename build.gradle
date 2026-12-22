@@ -1,0 +1,93 @@
+plugins {
+    id "fabric-loom" version "1.11-SNAPSHOT"
+    id "java"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+    testImplementation "org.junit.jupiter:junit-jupiter:5.11.4"
+    testRuntimeOnly "org.junit.platform:junit-platform-launcher:1.11.4"
+
+}
+
+// The in-game tests start a real Minecraft server, which needs the Minecraft EULA
+// (https://aka.ms/MinecraftEULA) to be accepted. Each person accepts it for themselves by putting
+// minecraft.eula=true in local.properties, which Git ignores. Without it the game tests are skipped.
+def localProperties = new Properties()
+file("local.properties").with { if (exists()) { withInputStream { localProperties.load(it) } } }
+def eulaAccepted = localProperties.getProperty("minecraft.eula") == "true"
+
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = "pycraft-gametest"
+        enableGameTests = true
+        enableClientGameTests = false
+        eula = eulaAccepted
+    }
+}
+
+// ./gradlew runScreenTest opens the game, checks the mod's screens at several window sizes (ScreenTest in the
+// gametest source set), writes build/screentest/screen-test-report.txt and quits; it fails if a check failed.
+// It needs a screen, so it is not part of ./gradlew build.
+loom {
+    runs {
+        screenTest {
+            inherit client
+            configName = "Screen Test"
+            source sourceSets.gametest
+            vmArg "-Dpycraft.screenTest=true"
+            runDir "build/screentest"
+        }
+    }
+}
+
+if (eulaAccepted) {
+    tasks.named("check") { dependsOn "runGameTest" }
+} else {
+    gradle.taskGraph.whenReady {
+        if (it.hasTask(tasks.named("check").get())) {
+            logger.warn("Game tests skipped: to run them, accept the Minecraft EULA (https://aka.ms/MinecraftEULA) " +
+                    "by adding the line minecraft.eula=true to a file named local.properties (see docs/development.md).")
+        }
+    }
+}
+
+processResources {
+    inputs.property "version", project.version
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+test {
+    useJUnitPlatform()
+    testLogging {
+        events "failed"
+        exceptionFormat "full"
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}

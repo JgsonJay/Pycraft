@@ -1,0 +1,20 @@
+{
+  "parent": "pycraft:root",
+  "display": {
+    "icon": {
+      "id": "pycraft:image_map"
+    },
+    "title": {
+      "translate": "advancements.pycraft.image_transform.title"
+    },
+    "description": {
+      "translate": "advancements.pycraft.image_transform.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "changed_a_picture": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
