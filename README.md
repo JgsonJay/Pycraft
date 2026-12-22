@@ -1,8 +1,8 @@
 # PyCraft
 
-PyCraft is a Minecraft mod that lets you write real Python inside the game: type a script into a Code Block, press
-Run, and it changes the world around you. It is for people learning Python who want to see their code do something,
-and for anyone curious about what matrices look like when they move blocks and pictures.
+PyCraft is a Minecraft mod that lets you write real Python inside the game. Type a script into a Code Block, press
+Run, and it interacts with the Minecraft world. It is for people learning Python who want to see their code do something,
+and to visualize matrices when they move blocks and pictures.
 
 ![Four PyCraft blocks on grass: Pattern, Image Map, Matrix Quiz and Pattern Rotate, with the in-game guide on the right](docs/images/pycraft-blocks.png)
 
