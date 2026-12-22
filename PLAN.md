@@ -303,6 +303,7 @@ A separate agent plays the part of someone who has never seen PyCraft. It gets o
 - **snake_case library names (2026-12-05).** The author chose Python's usual underscored names for every library function, replacing the camelCase names used since 0.4.0 (`toArray` and others); earlier, Claude had offered only to add a camelCase `playerPosition` for consistency the other way. Old names are not kept working; they give an error with the new name.
 - **Matrix Quiz boxes overlapping at 320 x 240 stay (2026-12-06).** The new screen test found that at the smallest window size the quiz's number boxes overlap. The author chose to leave it, since nobody plays that small; the screen test skips that one case, as it does the About button's overlap with the copyright line on the title screen (2026-12-02).
 - **Version 1.0.0 (2026-12-06).** The author chose 1.0 because every main intended feature is in and several fixes and tests are done. The author chose to show the version in the README only, and the release name "the complete mod" from Claude's options.
+- **MIT license (2026-12-21).** The author chose MIT, so others may reuse the code. The mod's own metadata (`fabric.mod.json`) already said MIT.
 
 ## Problems
 

@@ -60,3 +60,7 @@ game and asked for changes, and Claude wrote the code.
 - [Every function in the `minecraft` library](docs/minecraft-library.md)
 - [What each demo block does](docs/prewritten-blocks.md)
 - [What changed in each version](CHANGELOG.md)
+
+## License
+
+[MIT](LICENSE)
